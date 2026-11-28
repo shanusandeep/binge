@@ -1,12 +1,12 @@
 {
   "sync": {
-    "at": "2026-11-28T08:04:26.133Z",
-    "durationSec": 237,
-    "added": 17,
+    "at": "2026-11-28T20:55:36.224Z",
+    "durationSec": 224,
+    "added": 16,
     "refreshed": 23,
-    "total": 1750,
+    "total": 1749,
     "calls": {
-      "tmdb": 4148,
+      "tmdb": 4141,
       "omdb": 0,
       "imdbDataset": 1
     }
