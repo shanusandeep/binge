@@ -1,10 +1,10 @@
 {
   "sync": {
-    "at": "2026-12-06T07:50:46.485Z",
-    "durationSec": 205,
-    "added": 15,
+    "at": "2026-12-06T21:21:26.730Z",
+    "durationSec": 416,
+    "added": 14,
     "refreshed": 22,
-    "total": 1768,
+    "total": 1766,
     "calls": {
       "tmdb": 4164,
       "omdb": 0,
