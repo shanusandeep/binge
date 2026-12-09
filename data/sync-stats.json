@@ -1,10 +1,10 @@
 {
   "sync": {
-    "at": "2026-12-09T00:05:08.685Z",
-    "durationSec": 243,
+    "at": "2026-12-09T11:46:36.005Z",
+    "durationSec": 384,
     "added": 16,
     "refreshed": 21,
-    "total": 1767,
+    "total": 1768,
     "calls": {
       "tmdb": 4163,
       "omdb": 0,
@@ -12,10 +12,10 @@
     }
   },
   "enrich": {
-    "at": "2026-12-08T11:51:05.445Z",
+    "at": "2026-12-09T12:30:08.861Z",
     "calls": {
-      "wikipedia": 461,
-      "wikidata": 174,
+      "wikipedia": 448,
+      "wikidata": 173,
       "gemini": 3
     }
   }
