@@ -1,7 +1,7 @@
 {
   "sync": {
-    "at": "2026-12-22T20:00:08.182Z",
-    "durationSec": 430,
+    "at": "2026-12-23T06:19:48.573Z",
+    "durationSec": 325,
     "added": 15,
     "refreshed": 24,
     "total": 1793,
@@ -12,10 +12,10 @@
     }
   },
   "enrich": {
-    "at": "2026-12-22T07:42:42.097Z",
+    "at": "2026-12-23T07:03:48.062Z",
     "calls": {
-      "wikipedia": 463,
-      "wikidata": 187,
+      "wikipedia": 466,
+      "wikidata": 172,
       "gemini": 3
     }
   }
