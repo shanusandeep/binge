@@ -1,21 +1,21 @@
 {
   "sync": {
-    "at": "2026-12-24T19:31:26.448Z",
-    "durationSec": 150,
-    "added": 17,
-    "refreshed": 27,
-    "total": 1795,
+    "at": "2026-12-25T06:30:15.570Z",
+    "durationSec": 363,
+    "added": 16,
+    "refreshed": 28,
+    "total": 1794,
     "calls": {
-      "tmdb": 4201,
+      "tmdb": 4188,
       "omdb": 0,
       "imdbDataset": 1
     }
   },
   "enrich": {
-    "at": "2026-12-24T07:07:06.032Z",
+    "at": "2026-12-25T07:14:49.806Z",
     "calls": {
-      "wikipedia": 447,
-      "wikidata": 171,
+      "wikipedia": 470,
+      "wikidata": 169,
       "gemini": 3
     }
   }
