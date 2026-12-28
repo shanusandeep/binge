@@ -1,9 +1,9 @@
 {
   "sync": {
-    "at": "2026-12-28T06:57:02.388Z",
-    "durationSec": 126,
-    "added": 18,
-    "refreshed": 24,
+    "at": "2026-12-28T23:22:02.801Z",
+    "durationSec": 192,
+    "added": 16,
+    "refreshed": 25,
     "total": 1800,
     "calls": {
       "tmdb": 4183,
